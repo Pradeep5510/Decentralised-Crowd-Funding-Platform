@@ -1,0 +1,295 @@
+/* Container */
+.campaign-container {
+    padding: 40px 20px;
+    background-color: #eef2f7;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* Left side description */
+.campaign-description {
+    flex: 1;
+    min-width: 280px;
+    max-width: 30%;
+    text-align: left;
+}
+
+.campaign-description h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.campaign-description p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+/* Right side campaign details */
+.campaign {
+    flex: 2;
+    min-width: 300px;
+    padding: 20px;
+    max-width: 65%;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Titles */
+.campaign h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #007BFF;
+}
+
+.campaign p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+/* Create Campaign Form */
+.campaign-creation {
+    margin-bottom: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.campaign-creation input {
+    padding: 10px;
+    font-size: 0.9rem;
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.campaign-creation button {
+    padding: 10px 15px;
+    font-size: 1rem;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.campaign-creation button:hover {
+    background-color: #0056b3;
+}
+
+/* Contribution Section */
+.contribution-section {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contribution-section input {
+    padding: 10px;
+    font-size: 0.9rem;
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.contribution-section button {
+    padding: 10px 15px;
+    font-size: 1rem;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.contribution-section button:hover {
+    background-color: #0056b3;
+}
+
+/* Request Section */
+.request-section {
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.request-section h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: #060606;
+}
+
+.request-section input {
+    padding: 8px;
+    font-size: 0.9rem;
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.request-section button {
+    padding: 8px 12px;
+    font-size: 1rem;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.request-section button:hover {
+    background-color: #1e7e34;
+}
+
+.request-section table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.request-section th,
+.request-section td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: left;
+    font-size: 0.9rem;
+}
+
+/* Vote Section */
+.vote-section {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.vote-section button {
+    padding: 8px 12px;
+    font-size: 1.1rem;
+    background-color: #ffc107;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.vote-section button:hover {
+    background-color: #e0a800;
+}
+
+/* Payment Section */
+.payment-section {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.payment-section button {
+    padding: 8px 12px;
+    font-size: 1rem;
+    background-color: #17a2b8;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.payment-section button:hover {
+    background-color: #117a8b;
+}
+
+/* Refund Section */
+.refund-section {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.refund-section button {
+    padding: 8px 12px;
+    font-size: 1rem;
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.refund-section button:hover {
+    background-color: #c82333;
+}
+
+/* Deployed Campaigns List */
+.campaign-list {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.campaign-list button {
+    padding: 8px 12px;
+    font-size: 0.9rem;
+    border-radius: 4px;
+    border: 1px solid #007BFF;
+    background-color: #fff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.campaign-list button:hover {
+    background-color: #007BFF;
+    color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .campaign-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width: 600px) {
+    .campaign-description h2,
+    .campaign h2 {
+        font-size: 1.5rem;
+    }
+
+    .campaign-description {
+        max-width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .campaign {
+        max-width: 100%;
+    }
+
+    .contribution-section button,
+    .request-section button {
+        font-size: 0.9rem;
+        padding: 8px 10px;
+    }
+
+    .request-section th, 
+    .request-section td {
+        font-size: 0.8rem;
+        padding: 8px;
+    }
+}

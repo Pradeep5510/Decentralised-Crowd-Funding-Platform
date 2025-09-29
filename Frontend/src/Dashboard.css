@@ -1,0 +1,124 @@
+/* General container */
+.dashboard-container {
+  padding: 40px 20px;
+  background-color: #eef2f7;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Headings */
+.dashboard-container h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #007BFF;
+}
+
+/* Summary cards */
+.dashboard-summary {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  text-align: center;
+  width: 200px;
+  transition: all 0.2s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.card h3 {
+  font-size: 1.2rem;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 1rem;
+  color: #555;
+  word-break: break-all; /* ensures long numbers or addresses wrap */
+}
+
+/* Dashboard sections (My Campaigns / Contributions) */
+.dashboard-section {
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.dashboard-section h3 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  color: #007BFF;
+}
+
+/* List styling */
+.dashboard-section ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.dashboard-section li {
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 8px;
+  border-left: 4px solid #007BFF;
+  font-size: 1rem;
+  color: #333;
+  transition: all 0.2s;
+  word-break: break-word; /* handles long addresses */
+}
+
+.dashboard-section li b {
+  color: #007BFF; /* highlight campaign title */
+}
+
+.dashboard-section li:hover {
+  background: #e6f0ff;
+  transform: translateY(-2px);
+}
+
+/* No data message */
+.dashboard-section p {
+  color: #555;
+  font-size: 1rem;
+  margin-top: 10px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .dashboard-summary {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 90%;
+    max-width: 300px;
+  }
+
+  .dashboard-section li {
+    font-size: 0.95rem;
+  }
+}
